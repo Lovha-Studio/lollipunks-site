@@ -4,59 +4,138 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lollipunks - an online party brawler</title>
-  <meta name="description" content="Lollipunks is an online party brawler where lollipop heroes knock each other off floating maps. By Lovha Studio.">
+  <meta name="description" content="Lollipunks is an online party brawler for up to 16 players. Knock lollipop heroes off floating maps. By Lovha Studio.">
   <link rel="canonical" href="https://lollipunks.com/">
   <link rel="icon" type="image/png" href="img/lollipunks_logo.png">
   <meta property="og:title" content="Lollipunks">
-  <meta property="og:description" content="An online party brawler where lollipop heroes knock each other off floating maps.">
+  <meta property="og:description" content="An online party brawler for up to 16 players. Knock your friends off the map.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://lollipunks.com/">
-  <meta property="og:image" content="https://lollipunks.com/img/lollipunks_logo.png">
+  <meta property="og:image" content="https://lollipunks.com/img/og-banner-1200x630.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Lollipunks, party brawler: four lollipop fighters cheer in a boxing ring.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@LollipunksGame">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- No cookies, analytics, trackers or files from other sites. Everything on this page loads from lollipunks.com. -->
-  <div class="wrap">
-    <header class="bar">
-      <a class="brand" href="index.html"><img src="img/lollipunks_logo.png" alt="" width="44" height="44">Lollipunks</a>
-      <nav><a href="privacy/index.html">Privacy</a></nav>
-    </header>
+  <!-- No cookies, analytics, trackers or files from other sites. Everything on this page loads from lollipunks.com. The X links are plain links. -->
+  <a class="skip" href="#main">Skip to the page</a>
+  <header class="top">
+    <a class="word" href="#">Lollipunks</a>
+    <nav aria-label="Sections">
+      <a href="#maps">Maps</a>
+      <a href="#modes">Modes</a>
+      <a href="#wardrobe">Wardrobe</a>
+    </nav>
+    <a class="btn btn-small" href="https://x.com/LollipunksGame" rel="noopener">Follow on X</a>
+  </header>
 
-    <main>
-      <section class="hero">
-        <img class="logo" src="img/lollipunks_logo.png" alt="Lollipunks" width="340" height="340">
-        <h1 class="chunky">Knock your friends <span>off the map.</span></h1>
-        <p class="lead">Lollipunks is an online party brawler. Lollipop heroes punch, kick and grapple each other off floating maps, and the last one standing wins.</p>
-        <span class="pill">In development &middot; Windows PC</span>
-      </section>
+  <main id="main">
+    <section class="hero">
+      <div class="banner-sticker">
+        <picture>
+          <source media="(max-width: 760px)" srcset="img/banner-phone-1080.jpg" width="1080" height="949">
+          <img src="img/banner-full-1600.jpg" width="1600" height="900" alt="Lollipunks, party brawler: four lollipop fighters cheer in a boxing ring under the lights.">
+        </picture>
+      </div>
+      <div class="hero-text">
+        <h1>Knock your friends off the map.</h1>
+        <p class="lead">Lollipunks is an online party brawler for up to 16 players. Punch, kick and grapple your way across floating maps, and be the last lollipop standing.</p>
+        <p class="cta-row"><a class="btn" href="https://x.com/LollipunksGame" rel="noopener">Follow for news on X</a></p>
+        <p class="status">In development for Windows PC. There is no public download yet.</p>
+      </div>
+    </section>
 
-      <section class="cards" aria-label="About the game">
-        <article class="panel card">
-          <h2 class="chunky">Bonk and fling</h2>
-          <p>Swing your fists, land a running kick, or hook a rival with your grapple and sling them into the void. Grab a heavy weapon when you find one.</p>
+    <section class="moves" aria-label="How it plays">
+      <figure class="tilt-l">
+        <img src="img/stk-punch.webp" width="764" height="828" alt="A teal lollipop throws a punch." loading="lazy">
+        <figcaption><h2>Punch and kick</h2><p>Swing your fists, land a running kick and roll out of trouble.</p></figcaption>
+      </figure>
+      <figure class="tilt-r">
+        <img src="img/stk-grapple.webp" width="764" height="596" alt="A yellow lollipop shoots its stretchy grapple arm." loading="lazy">
+        <figcaption><h2>Grapple and fling</h2><p>Hook a rival with your stretchy arm and sling them into the void.</p></figcaption>
+      </figure>
+      <figure class="tilt-l">
+        <img src="img/stk-heavy.webp" width="764" height="770" alt="A lollipop punches with the Big Bopper, a giant glove." loading="lazy">
+        <figcaption><h2>Heavy weapons</h2><p>Grab a giant glove and send someone flying.</p></figcaption>
+      </figure>
+    </section>
+
+    <section class="band">
+      <p>Up to 16 players. Five maps, three modes, twenty skins and eleven heavy weapons. Practise against bots any time.</p>
+    </section>
+
+    <section class="maps" id="maps">
+      <h2 class="title">Five maps to fall off</h2>
+      <ul class="photos">
+        <li><img src="img/map-funfair.jpg" width="1280" height="720" alt="Hightide Funfair: a wooden pier with a Ferris wheel over the sea." loading="lazy"><h3>Hightide Funfair</h3><p>A seaside pier with a Ferris wheel and the sea waiting below.</p></li>
+        <li><img src="img/map-flame.jpg" width="1280" height="720" alt="Flame Haven: a castle on floating islands over lava." loading="lazy"><h3>Flame Haven</h3><p>A castle on floating islands over a lake of lava.</p></li>
+        <li><img src="img/map-grove.jpg" width="1280" height="720" alt="Bouncecap Grove: giant mushrooms at dusk." loading="lazy"><h3>Bouncecap Grove</h3><p>Giant smiling mushrooms that bounce you sky-high.</p></li>
+        <li><img src="img/map-shiver.jpg" width="1280" height="720" alt="Shiver Bay: ice floes around a ship and a lighthouse." loading="lazy"><h3>Shiver Bay</h3><p>Slippery ice floes, a ship and a smiling lighthouse.</p></li>
+        <li><img src="img/map-fizz.jpg" width="1280" height="720" alt="Fizzworks: a soda factory with belts and a giant bottle." loading="lazy"><h3>Fizzworks</h3><p>A soda factory full of belts, stompers and a giant bottle.</p></li>
+      </ul>
+    </section>
+
+    <section class="modes" id="modes">
+      <h2 class="title">Three ways to win</h2>
+      <div class="mode-row">
+        <article class="m-pink">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M6 50c6-4 10-4 16 0s10 4 16 0 10-4 16 0" fill="none" stroke="#1B1B3A" stroke-width="4" stroke-linecap="round"/><path d="M14 42h36l-5 6H19z" fill="#fff" stroke="#1B1B3A" stroke-width="3" stroke-linejoin="round"/><circle cx="32" cy="16" r="8" fill="#FFD23F" stroke="#1B1B3A" stroke-width="3"/><path d="M32 24v14" stroke="#1B1B3A" stroke-width="4" stroke-linecap="round"/></svg>
+          <h3>Battle royale</h3>
+          <p>Everyone for themselves on islands that sink. The last one standing wins.</p>
         </article>
-        <article class="panel card">
-          <h2 class="chunky">Floating maps</h2>
-          <p>Fight on islands that sink, slide and bounce: lava, ice, wind, bounce pads and moving traps. Fall off too often and you're out.</p>
+        <article class="m-teal">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="46" rx="24" ry="9" fill="#fff" stroke="#1B1B3A" stroke-width="3"/><path d="M32 46V10" stroke="#1B1B3A" stroke-width="4" stroke-linecap="round"/><path d="M33 11h18l-5 7 5 7H33z" fill="#FF5DA2" stroke="#1B1B3A" stroke-width="3" stroke-linejoin="round"/></svg>
+          <h3>King of the hill</h3>
+          <p>Two teams fight over a ring that moves around the map. Hold it to score.</p>
         </article>
-        <article class="panel card">
-          <h2 class="chunky">Your lollipop</h2>
-          <p>Play to level up and unlock skins for your hero, in any colour you like. Bots fill the empty spots in a game.</p>
+        <article class="m-orange">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 46 6 18l15 12 11-18 11 18 15-12-4 28z" fill="#FFD23F" stroke="#1B1B3A" stroke-width="3" stroke-linejoin="round"/><path d="M10 46h44v8H10z" fill="#fff" stroke="#1B1B3A" stroke-width="3" stroke-linejoin="round"/></svg>
+          <h3>Wear the crown</h3>
+          <p>Wear the crown to score. Knock its wearer out and it's yours.</p>
         </article>
-      </section>
+      </div>
+    </section>
 
-      <section class="panel join">
-        <h2 class="chunky">Playing right now</h2>
-        <p>Lollipunks is in a closed test with a small group of friends. There is no public download yet.</p>
-        <p>Online play needs a free Epic Games account: you sign in with Epic when the game starts. Read what the game does with your data in the <a href="privacy/index.html">privacy policy</a>.</p>
-      </section>
-    </main>
+    <section class="wardrobe" id="wardrobe">
+      <h2 class="title">Collect the whole sheet</h2>
+      <p class="lead">Twenty skins, in any colour you like. Play to level up and unlock them. Here are eight.</p>
+      <ul class="sheet">
+        <li><img src="img/stk-cowboy.webp" width="764" height="1506" alt="" loading="lazy"><span>Cowboy</span></li>
+        <li><img src="img/stk-captain.webp" width="764" height="1492" alt="" loading="lazy"><span>Captain</span></li>
+        <li><img src="img/stk-spacecadet.webp" width="764" height="1656" alt="" loading="lazy"><span>Space Cadet</span></li>
+        <li><img src="img/stk-luchador.webp" width="764" height="1431" alt="" loading="lazy"><span>Luchador</span></li>
+        <li><img src="img/stk-viking.webp" width="764" height="1607" alt="" loading="lazy"><span>Viking</span></li>
+        <li><img src="img/stk-doublescoop.webp" width="764" height="1723" alt="" loading="lazy"><span>Double Scoop</span></li>
+        <li><img src="img/stk-toadstool.webp" width="764" height="1301" alt="" loading="lazy"><span>Toadstool</span></li>
+        <li><img src="img/stk-wizard.webp" width="764" height="1646" alt="" loading="lazy"><span>Wizard</span></li>
+      </ul>
+    </section>
 
-    <footer>
-      <p>&copy; 2026 Lovha Studio &middot; <a href="privacy/index.html">Privacy policy</a></p>
-      <p>Contact: <a href="mailto:contact@lollipunks.com">contact@lollipunks.com</a></p>
-      <p>This site sets no cookies and uses no analytics or trackers.</p>
-    </footer>
-  </div>
+    <section class="heavies">
+      <div class="heavy-card">
+        <h2 class="title">Eleven heavy weapons</h2>
+        <p>Giant gloves you wear over your fist, from the Big Bopper to the Wrecking Ball. Grab one when you find it.</p>
+        <img src="img/heavies.webp" width="1920" height="690" alt="All eleven heavy weapons: oversized gloves and fists in bright colours." loading="lazy">
+      </div>
+    </section>
+
+    <section class="join">
+      <h2 class="title">Play with us</h2>
+      <p>Lollipunks is in a closed test with a small group of friends. There is no public download yet. Follow us on X to hear when that changes.</p>
+      <p>Online play needs a free Epic Games account: you sign in with Epic when the game starts. Read what the game does with your data in the <a href="privacy/index.html">privacy policy</a>.</p>
+      <p class="cta-row"><a class="btn" href="https://x.com/LollipunksGame" rel="noopener">Follow for news on X</a></p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>&copy; 2026 Lovha Studio</p>
+    <p><a href="privacy/index.html">Privacy policy</a></p>
+    <p><a href="mailto:contact@lollipunks.com">contact@lollipunks.com</a></p>
+    <p><a href="https://x.com/LollipunksGame" rel="noopener">@LollipunksGame on X</a></p>
+    <p class="quiet">This site sets no cookies and uses no analytics or trackers.</p>
+  </footer>
 </body>
 </html>
