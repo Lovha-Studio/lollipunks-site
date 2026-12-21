@@ -20,7 +20,7 @@
   <meta property="og:image:alt" content="Lollipunks, party brawler: four lollipop fighters cheer in a boxing ring.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@LollipunksGame">
-  <link rel="stylesheet" href="style.css?v=20261220-2">
+  <link rel="stylesheet" href="style.css?v=20261221">
 </head>
 <body>
   <!-- No cookies, analytics, trackers or files from other sites. Everything on this page loads from lollipunks.com. The X links are plain links. -->
@@ -103,8 +103,33 @@
     </section>
 
     <section class="wardrobe" id="wardrobe">
-      <h2 class="title">Collect the whole sheet</h2>
-      <p class="lead">Twenty skins, in any colour you like. Play to level up and unlock them. Here are eight.</p>
+      <h2 class="title">Try everything on</h2>
+      <p class="lead">Twenty skins and eleven heavy weapons, in any colour you like. Turn them round here, then play to level up and unlock them.</p>
+      <div class="dress" data-wardrobe="wardrobe/" hidden>
+        <div class="dress-left">
+          <div class="stage">
+            <img class="stage-poster" src="wardrobe/poster.webp?v=20261221" width="640" height="800" alt="" loading="lazy">
+            <canvas class="stage-3d" role="slider" tabindex="0" aria-label="Turn the model" aria-valuemin="0" aria-valuemax="359" aria-valuenow="26"></canvas>
+            <button class="stage-open" type="button">Show it in 3D</button>
+            <p class="stage-hint" aria-hidden="true">Drag to turn</p>
+            <button class="turn turn-l" type="button" data-turn="-1" aria-label="Turn left"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <button class="turn turn-r" type="button" data-turn="1" aria-label="Turn right"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+          </div>
+          <div class="look">
+            <p class="look-text" aria-live="polite"><strong class="look-name">Lollipop</strong> <span class="look-note">with the Big Bopper</span></p>
+            <div class="views" role="group" aria-label="What to look at">
+              <button type="button" data-view="fighter" aria-pressed="true">Fighter</button>
+              <button type="button" data-view="weapon" aria-pressed="false">Weapon</button>
+            </div>
+          </div>
+        </div>
+        <div class="dress-right">
+          <fieldset class="picks" data-list="skin"><legend>Skins</legend></fieldset>
+          <fieldset class="picks" data-list="heavy"><legend>Heavy weapons</legend></fieldset>
+          <fieldset class="picks picks-colour" data-list="colour"><legend>Player colour</legend></fieldset>
+        </div>
+      </div>
+      <noscript>
       <ul class="sheet">
         <li><img src="img/stk-cowboy.webp" width="764" height="1506" alt="" loading="lazy"><span>Cowboy</span></li>
         <li><img src="img/stk-captain.webp" width="764" height="1492" alt="" loading="lazy"><span>Captain</span></li>
@@ -115,6 +140,7 @@
         <li><img src="img/stk-toadstool.webp" width="764" height="1301" alt="" loading="lazy"><span>Toadstool</span></li>
         <li><img src="img/stk-wizard.webp" width="764" height="1646" alt="" loading="lazy"><span>Wizard</span></li>
       </ul>
+      </noscript>
     </section>
 
     <section class="heavies">
@@ -141,5 +167,6 @@
     <p><a href="https://x.com/LollipunksGame" target="_blank" rel="noopener noreferrer">@LollipunksGame on X</a></p>
     <p class="quiet">This site sets no cookies and uses no analytics or trackers.</p>
   </footer>
+  <script src="wardrobe/wardrobe.js?v=20261221" defer></script>
 </body>
 </html>
